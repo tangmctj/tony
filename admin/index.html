@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>思创官网后台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>思创官网管理后台</h1>
+
+      <section class="panel" id="loginPanel">
+        <h2>管理员登录</h2>
+        <form id="loginForm" class="form-grid">
+          <input name="username" placeholder="用户名" required />
+          <input name="password" type="password" placeholder="密码" required />
+          <button type="submit">登录</button>
+        </form>
+        <p id="loginMsg"></p>
+      </section>
+
+      <section class="panel hidden" id="adminPanel">
+        <h2>新闻管理</h2>
+        <form id="newsForm" class="form-grid">
+          <input name="title" placeholder="新闻标题" required />
+          <input name="summary" placeholder="新闻摘要" />
+          <textarea name="content" placeholder="新闻正文" required></textarea>
+          <input name="cover_image" placeholder="封面图 URL" />
+          <label><input type="checkbox" name="is_published" checked /> 发布</label>
+          <button type="submit">新增新闻</button>
+        </form>
+
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>标题</th>
+              <th>发布时间</th>
+              <th>状态</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="newsTable"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
