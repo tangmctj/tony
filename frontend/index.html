@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>上海思创网络科技有限公司</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <h1>上海思创网络</h1>
+        <nav>
+          <a href="#about">关于我们</a>
+          <a href="#services">解决方案</a>
+          <a href="#news">新闻资讯</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="overlay">
+        <div class="container">
+          <h2 id="heroTitle">数字化赋能企业增长</h2>
+          <p id="heroSubtitle">专注企业官网、系统开发与运营增长，打造可信赖的信息化合作伙伴。</p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="about" class="container block">
+        <h3>关于我们</h3>
+        <p id="aboutText"></p>
+      </section>
+
+      <section id="services" class="block light">
+        <div class="container">
+          <h3>核心服务</h3>
+          <div id="serviceList" class="grid"></div>
+        </div>
+      </section>
+
+      <section id="news" class="container block">
+        <h3>新闻动态</h3>
+        <div id="newsList" class="news-list"></div>
+      </section>
+
+      <section id="contact" class="block light">
+        <div class="container">
+          <h3>在线咨询</h3>
+          <form id="contactForm" class="contact-form">
+            <input name="name" placeholder="姓名*" required />
+            <input name="company" placeholder="公司名称" />
+            <input name="phone" placeholder="联系电话*" required />
+            <input name="email" placeholder="邮箱" type="email" />
+            <textarea name="message" placeholder="请输入您的需求*" required></textarea>
+            <button type="submit">提交咨询</button>
+          </form>
+          <p id="contactMsg"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">© 2026 上海思创网络科技有限公司 | 沪ICP备XXXXXXX号</div>
+    </footer>
+    <script src="./main.js"></script>
+  </body>
+</html>
